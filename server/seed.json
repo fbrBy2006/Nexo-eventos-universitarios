@@ -1,0 +1,62 @@
+{
+  "events": [
+    {
+      "id": "evt-101",
+      "title": "Diseño de productos digitales con propósito",
+      "description": "Un taller práctico para convertir problemas reales en experiencias digitales claras, útiles y accesibles.",
+      "category": "Taller",
+      "date": "2026-12-16",
+      "time": "10:00",
+      "location": "Laboratorio de Innovación, pabellón B",
+      "capacity": 36,
+      "organizer": "Facultad de Diseño",
+      "accent": "peach"
+    },
+    {
+      "id": "evt-102",
+      "title": "Inteligencia artificial para el bien común",
+      "description": "Conversatorio con docentes e invitados sobre oportunidades, límites y responsabilidad al crear sistemas de IA.",
+      "category": "Conferencia",
+      "date": "2026-12-18",
+      "time": "15:30",
+      "location": "Auditorio Central",
+      "capacity": 120,
+      "organizer": "Escuela de Ingeniería",
+      "accent": "lavender"
+    },
+    {
+      "id": "evt-103",
+      "title": "Ciencia abierta: compartir para avanzar",
+      "description": "Seminario sobre prácticas de investigación abierta, repositorios y colaboración interdisciplinaria.",
+      "category": "Seminario",
+      "date": "2026-12-20",
+      "time": "09:00",
+      "location": "Sala de Grados, edificio C",
+      "capacity": 60,
+      "organizer": "Dirección de Investigación",
+      "accent": "mint"
+    },
+    {
+      "id": "evt-104",
+      "title": "Comunicación que conecta equipos",
+      "description": "Herramientas de comunicación, escucha y colaboración para proyectos académicos con equipos diversos.",
+      "category": "Taller",
+      "date": "2026-12-22",
+      "time": "11:00",
+      "location": "Aula colaborativa 204",
+      "capacity": 28,
+      "organizer": "Bienestar Universitario",
+      "accent": "blue"
+    }
+  ],
+  "participants": [
+    { "id": "par-201", "firstName": "Lucía", "lastName": "Rojas", "email": "lucia.rojas@universidad.edu", "faculty": "Diseño" },
+    { "id": "par-202", "firstName": "Mateo", "lastName": "Salazar", "email": "mateo.salazar@universidad.edu", "faculty": "Ingeniería" },
+    { "id": "par-203", "firstName": "Camila", "lastName": "Vega", "email": "camila.vega@universidad.edu", "faculty": "Educación" }
+  ],
+  "registrations": [
+    { "id": "reg-301", "eventId": "evt-101", "participantId": "par-201", "registeredAt": "2026-12-08T10:15:00.000Z" },
+    { "id": "reg-302", "eventId": "evt-102", "participantId": "par-202", "registeredAt": "2026-12-09T13:20:00.000Z" },
+    { "id": "reg-303", "eventId": "evt-102", "participantId": "par-203", "registeredAt": "2026-12-10T16:40:00.000Z" }
+  ]
+}
